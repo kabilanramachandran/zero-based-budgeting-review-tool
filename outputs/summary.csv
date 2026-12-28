@@ -1,0 +1,11 @@
+cost_line,necessity_score,efficiency_score,risk_if_cut_score,alternatives_score,weighted_score,grade
+Consultants,95.0,47.8,93.3,84.5,78.92,Strong
+Training,92.3,78.8,39.0,95.3,78.04,Strong
+Marketing retainers,77.5,84.3,85.2,55.1,77.72,Strong
+Subscriptions,69.6,90.4,77.0,59.3,75.77,Strong
+Facilities,85.0,47.4,80.5,83.6,72.61,Strong
+Insurance,60.5,59.0,89.2,55.4,65.03,Strong
+Travel,61.5,53.0,80.5,67.7,63.68,Developing
+Office rent,86.0,40.3,71.7,41.7,62.78,Developing
+Utilities,62.1,56.8,70.5,58.8,61.7,Developing
+Software licences,37.0,60.4,86.3,42.0,54.63,Developing

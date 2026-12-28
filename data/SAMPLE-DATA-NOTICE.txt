@@ -1,0 +1,3 @@
+SAMPLE / SYNTHETIC DATA
+All records in this folder are invented for portfolio demonstration.
+No real clients, employers, people or transactions.
